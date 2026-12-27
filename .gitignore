@@ -1,2 +1,7 @@
-site_pinger
+/network-pinger
+/site_pinger
+/pinger
+*.exe
 *.log
+*.jsonl
+/urls.txt
